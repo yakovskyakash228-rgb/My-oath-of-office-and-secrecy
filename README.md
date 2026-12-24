@@ -1,2 +1,14 @@
 # My-oath-of-office-and-secrecy
 My oath of office and secrecy 
+
+i akash Yakovsky do swear today on my inviting people of loyalty and friendship to the solar system that I will show you the way forward to setting up this universe into peace and tranquility and everlasting harmony of existence for you my dear friends 
+
+i akash Yakovsky do swear today on my inviting people of loyalty and friendship to the solar system that I shall make known to you my friends the inner information of my administration and governance as and when I think necessary that you know which 
+
+i akash Yakovsky do swear today on my inviting people of loyalty and friendship to the solar system that to keep my administration and governance going well i accept your gracious gift of Lakshmi Shah into my life as my first companion 
+
+i akash Yakovsky do swear today on my inviting people of loyalty and friendship to the solar system that I conduct through my administration and governance with kindness and without fear or favour affection or ill will 
+
+i akash Yakovsky do swear today on my inviting people of loyalty and friendship to the solar system that your future is my responsibility forever into the history of time ahead 
+
+(to be administered to me by the honorable commander of the solar system his excellency uncle jayesh ranjan and the honorable President of Swiss confederation and the honorable prime minister of Palestine)
