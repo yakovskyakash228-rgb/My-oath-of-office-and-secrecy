@@ -5,7 +5,7 @@ i akash Yakovsky do swear today on my inviting people of loyalty and friendship 
 
 i akash Yakovsky do swear today on my inviting people of loyalty and friendship to the solar system that I shall make known to you my friends the inner information of my administration and governance as and when I think necessary that you know which 
 
-i akash Yakovsky do swear today on my inviting people of loyalty and friendship to the solar system that to keep my administration and governance going well i accept your gracious gift of Lakshmi Shah into my life as my first companion 
+i akash Yakovsky do swear today on my inviting people of loyalty and friendship to the solar system that to keep my administration and governance going well i accept your gracious gift of Lakshmi Shah and her sister sreedevi and her sister into my life as my first four companions
 
 i akash Yakovsky do swear today on my inviting people of loyalty and friendship to the solar system that I conduct through my administration and governance with kindness and without fear or favour affection or ill will 
 
