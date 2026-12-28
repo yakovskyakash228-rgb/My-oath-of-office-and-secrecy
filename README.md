@@ -12,3 +12,7 @@ i akash Yakovsky do swear today on my inviting people of loyalty and friendship 
 i akash Yakovsky do swear today on my inviting people of loyalty and friendship to the solar system that your future is my responsibility forever into the history of time ahead 
 
 (to be administered to me by the honorable commander of the solar system his excellency uncle jayesh ranjan and the honorable President of Swiss confederation and the honorable prime minister of Palestine)
+
+this file is now my diplomatic enclave 
+
+above post paid for by me from my account https://www.lgt.com/global-en 
