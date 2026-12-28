@@ -13,6 +13,6 @@ i akash Yakovsky do swear today on my inviting people of loyalty and friendship 
 
 (to be administered to me by the honorable commander of the solar system his excellency uncle jayesh ranjan and the honorable President of Swiss confederation and the honorable prime minister of Palestine)
 
-this file is now my diplomatic enclave of same status and provision by me all over itself 
+this file is now my diplomatic enclave of same status and provision by me all over itself with same built environment with facilities amenities etc residences farms mobility offices reservation diplomatic timeline diplomatic visits path etc as I 
 
-above post paid for by me from my account https://www.lgt.com/global-en 
+above paragraph paid for by me from my account https://www.lgt.com/global-en 
